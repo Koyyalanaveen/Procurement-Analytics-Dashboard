@@ -40,6 +40,24 @@ This project addresses these challenges through data-driven analysis and interac
 
 ---
 
+## SQL Case Study
+
+This project includes a SQL case study with 30 business-focused queries covering procurement spend, supplier performance, delivery delays, defect rates, compliance tracking, savings opportunity, and high-risk supplier identification.
+
+SQL skills used:
+- SELECT, WHERE, ORDER BY
+- GROUP BY and aggregate functions
+- CASE WHEN logic
+- CTEs
+- Subqueries
+- Window functions
+- KPI calculations
+- Business insight generation
+
+File:
+`sql_queries/procurement_sql_case_study.sql`
+
+---
 ## 📊 Data Cleaning & Transformation Process
 
 **Steps performed:**
