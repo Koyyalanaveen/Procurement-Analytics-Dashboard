@@ -141,8 +141,9 @@ Procurement-Analytics-Dashboard/
 ├── PAGE 1                                  # Dashboard screenshot (Procurement Overview)
 ├── PAGE 2                                  # Dashboard screenshot (Supplier Performance)
 ├── PAGE 3                                  # Dashboard screenshot (Cost & Savings)
-└── README.md                               # Project documentation
-```
+├──procurement_sql_case_study               # SQL queries             
+└── README.md                               # Project documentation.
+
 
 ---
 
