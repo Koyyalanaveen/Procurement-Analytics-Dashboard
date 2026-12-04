@@ -2,7 +2,7 @@
 
 **Data Analyst Portfolio Project | Power BI Dashboard | Power Query ETL | KPI Reporting**
 
-An end-to-end Business Intelligence project analyzing procurement operations and supplier performance using real-world data — 777 purchase orders spanning 2022–2024 across 5 suppliers and multiple product categories.
+An end-to-end Business Intelligence project analyzing procurement operations and supplier performance using Kaggle sythetic dataset — 777 purchase orders spanning 2022–2024 across 5 suppliers and multiple product categories.
 
 ---
 
